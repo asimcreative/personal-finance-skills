@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Debt Payoff Planner: free agent skill | Personal Finance Skills</title>
+<meta name="description" content="Lists every debt with balance, rate and minimum payment, compares the avalanche (highest rate first) and snowball (smallest balance first) orders, and builds...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/personal-finance-skills/skill/debt-payoff-planner/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Personal Finance Skills">
+<meta property="og:title" content="Debt Payoff Planner: free agent skill | Personal Finance Skills">
+<meta property="og:description" content="Lists every debt with balance, rate and minimum payment, compares the avalanche (highest rate first) and snowball (smallest balance first) orders, and builds a month-by-month payoff schedule with a...">
+<meta property="og:url" content="https://asimcreative.github.io/personal-finance-skills/skill/debt-payoff-planner/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f5f4a'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/personal-finance-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Debt Payoff Planner","name":"Debt Payoff Planner","description":"Lists every debt with balance, rate and minimum payment, compares the avalanche (highest rate first) and snowball (smallest balance first) orders, and builds a month-by-month payoff schedule with a debt-free date and total interest, using a small script. Use when someone asks \"how do I pay off my debt\", \"snowball or avalanche\", \"which credit card should I pay first\", \"when will I be debt free\" or \"I only ever pay the minimum\".","url":"https://asimcreative.github.io/personal-finance-skills/skill/debt-payoff-planner/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"debt payoff planner, personal-finance, budgeting, budget, emergency-fund, debt-payoff","isPartOf":{"@type":"CreativeWork","name":"Personal Finance Skills","url":"https://asimcreative.github.io/personal-finance-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/personal-finance-skills/skill/debt-payoff-planner/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Personal Finance Skills","item":"https://asimcreative.github.io/personal-finance-skills/"},{"@type":"ListItem","position":2,"name":"Debt Payoff Planner","item":"https://asimcreative.github.io/personal-finance-skills/skill/debt-payoff-planner/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Personal Finance Skills</a> / Debt Payoff Planner</nav>
+<h1>Debt Payoff Planner</h1>
+<p>Lists every debt with balance, rate and minimum payment, compares the avalanche (highest rate first) and snowball (smallest balance first) orders, and builds a month-by-month payoff schedule with a debt-free date and total interest, using a small script. Use when someone asks &quot;how do I pay off my debt&quot;, &quot;snowball or avalanche&quot;, &quot;which credit card should I pay first&quot;, &quot;when will I be debt free&quot; or &quot;I only ever pay the minimum&quot;.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/personal-finance-skills/blob/main/skills/debt-payoff-planner/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 15 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills are for education and planning. They are not financial, tax or legal advice. Rules, rates and benefits differ by country and change over time, so confirm important decisions with a licensed professional or an official source where you live.</p>
+<div class="layout">
+<article class="skill">
+<p>Paying off several debts is a sequencing problem: pay every minimum, then send all the extra money to one target debt at a time, and roll each finished payment into the next. This skill picks the order with the person, shows the cost of each choice, and writes a schedule they can follow. It does not make payments or contact lenders.</p>
+<h2 id="build-the-debt-list-first">Build the debt list first</h2>
+<p>Ask the person to read each figure from their latest statement or lender app, not from memory.</p>
+<pre><code class="language-text">Name     Balance   Rate (APR)   Minimum   Due day   Type and notes
+Card A     2,400       24%          60       5th    revolving
+Card B       900       18%          25      12th    revolving
+Car loan   5,000        9%         150      20th    fixed term, secured on the car</code></pre>
+<p>Also ask about:</p>
+<ul><li>Promotional rates and when they end. A 0% period that ends in four months changes the order.</li><li>Fees: annual fees, late fees, early repayment charges on loans.</li><li>Secured debts (car, home, gold) and any debt in arrears or with collectors. These are about consequences, not only interest, and may need to come first. See financial-setback-plan.</li><li>Informal debts to family or friends, and whether they carry an expectation of timing.</li><li>The total amount the person can pay toward all debts each month. That number must come from their budget, not from hope.</li></ul>
+<h2 id="choosing-the-order">Choosing the order</h2>
+<p><strong>Avalanche:</strong> extra money goes to the highest interest rate first. It costs the least interest.</p>
+<p><strong>Snowball:</strong> extra money goes to the smallest balance first. It costs more interest but gives an early win, which helps many people keep going.</p>
+<p>Neither is wrong. Show both and let the person choose. A plan they stick with beats a cheaper plan they abandon.</p>
+<p>Hybrid choices are fine too: clear one tiny balance first for the win, then switch to avalanche.</p>
+<h2 id="run-the-numbers">Run the numbers</h2>
+<p>Use <a href="https://github.com/asimcreative/personal-finance-skills/blob/main/skills/debt-payoff-planner/payoff.mjs">payoff.mjs</a>. Save the debt list as JSON and run it with the monthly budget and the order:</p>
+<pre><code class="language-bash">node payoff.mjs debts.json 400 avalanche
+node payoff.mjs debts.json 400 snowball</code></pre>
+<p>The script charges interest as balance times APR divided by 12 each month, pays every minimum, then sends the rest to the target. Real lenders may charge daily interest, add fees, or apply payments in their own order, so the result is a plan, not a statement.</p>
+<p>The script keeps each minimum fixed at today's amount. Card minimums are often a percentage of the balance, so the lender's required minimum shrinks as the balance falls. Tell the person to keep paying the planned amount anyway: following the shrinking minimum is how card debt lasts for many years. If a debt's minimum is less than its monthly interest, the balance grows; the script reports it as not paid off, and that debt needs attention first.</p>
+<p>Before running it, check the total budget is at least the sum of all minimums. The script refuses a budget below that, because the plan would already be missing payments.</p>
+<p>For the hypothetical debts above with 400 a month:</p>
+<pre><code class="language-text">Avalanche: Card A paid off month 13, Card B month 16, car loan month 24.
+           Total interest about 1,089.
+Snowball:  Card B paid off month 5, Card A month 16, car loan month 24.
+           Total interest about 1,144.</code></pre>
+<p>Explain it plainly: both finish in about two years. Avalanche saves about 55 in this example. Snowball clears the first debt eight months sooner. With only the minimums (235 a month, rolling each finished payment forward), it takes about 48 months and about 2,975 in interest. That comparison is usually the most motivating line in the whole plan.</p>
+<h2 id="things-that-quietly-break-a-payoff-plan">Things that quietly break a payoff plan</h2>
+<ul><li><strong>New borrowing on the cards being paid down.</strong> Ask whether the person wants to remove saved card details from shopping apps or keep the card at home. Their choice.</li><li><strong>No emergency fund.</strong> The first surprise lands back on a card. A small starter fund usually comes first. See emergency-fund-planner.</li><li><strong>Paying extra without telling the lender how to apply it.</strong> On some loans, extra payments reduce future instalments instead of the balance, or cut interest only if marked as principal. Ask the person to check with the lender.</li><li><strong>Consolidation and balance transfers.</strong> They can lower the rate, but check transfer fees, the rate after the promotion, the new term length and whether the old cards will be used again. A longer term can cost more in total even at a lower rate.</li><li><strong>Debt relief offers that charge upfront fees or tell people to stop paying.</strong> Tell the person to check any company with their country's regulator and to look for free, non-profit debt advice first.</li></ul>
+<h2 id="hand-over-the-plan">Hand over the plan</h2>
+<p>Give the person:</p>
+<ol><li>The debt list, in the chosen order.</li><li>The monthly payment for each debt this month.</li><li>The expected payoff month for each debt and the debt-free month.</li><li>What to do when a debt is cleared: add its full payment to the next target.</li><li>A check-in date each month to update balances from real statements and rerun the script.</li></ol>
+<p>Interest rates, credit rules and debt laws differ by country. For anything beyond ordering payments, such as negotiating with a lender, insolvency options or legal letters, suggest a licensed or non-profit debt adviser where they live. The agent never makes payments or contacts lenders for the person.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/personal-finance-skills --skill debt-payoff-planner</code></pre><p>Or copy the <code>skills/debt-payoff-planner</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#build-the-debt-list-first">Build the debt list first</a></li><li><a href="#choosing-the-order">Choosing the order</a></li><li><a href="#run-the-numbers">Run the numbers</a></li><li><a href="#things-that-quietly-break-a-payoff-plan">Things that quietly break a payoff plan</a></li><li><a href="#hand-over-the-plan">Hand over the plan</a></li></ul></div>
+<div class="box"><h2>More Personal Finance Skills</h2><ul><li><a href="../big-purchase-check/">Big Purchase Check</a></li><li><a href="../cash-flow-calendar/">Cash Flow Calendar</a></li><li><a href="../couples-money-talk/">Couples Money Talk</a></li><li><a href="../emergency-fund-planner/">Emergency Fund Planner</a></li><li><a href="../financial-setback-plan/">Financial Setback Plan</a></li><li><a href="../irregular-income-budget/">Irregular Income Budget</a></li><li><a href="../kids-money-lessons/">Kids Money Lessons</a></li><li><a href="../lending-to-family/">Lending to Family</a></li><li><a href="../monthly-budget-builder/">Monthly Budget Builder</a></li><li><a href="../net-worth-statement/">Net Worth Statement</a></li><li><a href="../recurring-bills-audit/">Recurring Bills Audit</a></li><li><a href="../savings-goal-planner/">Savings Goal Planner</a></li><li><a href="../spending-review/">Spending Review</a></li><li><a href="../windfall-plan/">Windfall Plan</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://github.com/asimcreative/web-dev-skills">web-dev-skills</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>
