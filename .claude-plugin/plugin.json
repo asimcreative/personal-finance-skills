@@ -1,0 +1,22 @@
+{
+  "name": "personal-finance-skills",
+  "version": "1.0.0",
+  "description": "Household budgets, emergency funds, debt payoff plans, savings goals and money conversations at home. 15 skills.",
+  "author": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "homepage": "https://asimcreative.github.io/personal-finance-skills/",
+  "repository": "https://github.com/asimcreative/personal-finance-skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "personal-finance",
+    "budgeting",
+    "budget"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "personal-finance-skills",
+  "description": "Household budgets, emergency funds, debt payoff plans, savings goals and money conversations at home. 15 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "personal-finance-skills",
+      "source": "./",
+      "description": "Household budgets, emergency funds, debt payoff plans, savings goals and money conversations at home. 15 skills.",
+      "category": "productivity"
+    }
+  ]
+}

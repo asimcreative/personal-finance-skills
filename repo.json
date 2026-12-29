@@ -1,0 +1,28 @@
+{
+  "name": "personal-finance-skills",
+  "title": "Personal Finance Skills",
+  "headline": "household budgets, emergency funds, debt payoff plans, savings goals and money conversations at home",
+  "description": "Agent skills for budgets, emergency funds, debt payoff and savings",
+  "intro": "Personal Finance Skills is a free, open-source collection of 15 agent skills for running a household's money: budgets, emergency funds, debt payoff plans, savings goals and the money conversations families find hard. Each skill is a SKILL.md file that tells an AI agent what to ask first, how to work through the numbers, which traps to point out and when to send the person to a licensed adviser. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "audience": "For individuals, couples and families who want help making a budget that holds, getting out of debt, saving for real goals or getting through a bad month, and for coaches, counsellors and developers who want an agent that handles household money questions carefully. The skills work with the person's own numbers, show the arithmetic, use hypothetical examples only, and leave every payment, transfer and message in the person's hands.",
+  "notice": "These skills are for education and planning. They are not financial, tax or legal advice. Rules, rates and benefits differ by country and change over time, so confirm important decisions with a licensed professional or an official source where you live.",
+  "accent": "#1f5f4a",
+  "category": "productivity",
+  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "skills", "personal-finance", "budgeting", "budget", "emergency-fund", "debt-payoff", "debt-snowball", "debt-avalanche", "savings-goals", "money-management", "household-finance", "financial-literacy", "sinking-funds", "net-worth"],
+  "tryFirst": [
+    { "problem": "I run out of money every month and want a budget I can stick to", "skill": "monthly-budget-builder" },
+    { "problem": "I have three credit cards and a loan and do not know which to pay first", "skill": "debt-payoff-planner" },
+    { "problem": "How much emergency savings do I need, and where should I keep it?", "skill": "emergency-fund-planner" },
+    { "problem": "Bills leave my account before payday and I keep paying overdraft fees", "skill": "cash-flow-calendar" },
+    { "problem": "My partner and I argue about money and want a fair way to split bills", "skill": "couples-money-talk" },
+    { "problem": "I just lost my job and cannot pay everything this month", "skill": "financial-setback-plan" }
+  ],
+  "faq": [
+    { "q": "How much should I keep in an emergency fund?", "a": "A common rule of thumb is three to six months of essential costs, such as housing, food, utilities, transport and minimum debt payments. Lean toward the higher end with one income, variable pay or dependants, and start with a smaller starter fund if you have nothing saved yet." },
+    { "q": "Is the debt snowball or the debt avalanche better?", "a": "The avalanche, which pays the highest interest rate first, costs the least interest. The snowball, which pays the smallest balance first, gives earlier wins that help many people keep going. The better method is the one you will stick with, and the debt-payoff-planner skill shows the cost difference for your own debts." },
+    { "q": "What is a sinking fund?", "a": "A sinking fund is money set aside each month for a cost you know is coming but that does not arrive monthly, such as yearly insurance, car servicing or school supplies. Divide the yearly cost by 12 and save that amount each month, so the bill is not a surprise." },
+    { "q": "How do I budget when my income changes every month?", "a": "Put all income into a holding account, pay yourself the same amount each month based on a low month rather than the average, and let good months refill the buffer. Set aside tax from every payment if it is not taken out for you." },
+    { "q": "Should I save or pay off debt first?", "a": "Many people build a small starter emergency fund first, then put extra money toward high-interest debt, then return to the full emergency fund. Without any savings, the next surprise often goes straight back on a card." },
+    { "q": "Can these skills give me financial advice or move my money?", "a": "No. They help you plan, calculate and prepare conversations using your own numbers. The agent never makes payments, transfers money or contacts lenders for you, and points you to a licensed adviser or official source where rules matter." }
+  ]
+}
