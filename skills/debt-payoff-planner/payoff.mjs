@@ -11,8 +11,24 @@ if (!file || !budgetArg) {
   console.error('Usage: node payoff.mjs debts.json <monthly budget> [avalanche|snowball]');
   process.exit(1);
 }
+if (order !== 'avalanche' && order !== 'snowball') {
+  console.error(`Unknown order "${order}". Use avalanche or snowball.`);
+  process.exit(1);
+}
 const budget = Number(budgetArg);
+if (!Number.isFinite(budget) || budget <= 0) {
+  console.error(`The monthly budget must be a positive number, not "${budgetArg}".`);
+  process.exit(1);
+}
 const debts = JSON.parse(readFileSync(file, 'utf8')).map((d) => ({ ...d, paid: 0, interest: 0, doneMonth: null }));
+for (const d of debts) {
+  for (const key of ['balance', 'apr', 'minimum']) {
+    if (!Number.isFinite(d[key]) || d[key] < 0) {
+      console.error(`${d.name ?? 'A debt'} needs a number for ${key} (0 or more).`);
+      process.exit(1);
+    }
+  }
+}
 const minimums = debts.reduce((sum, d) => sum + d.minimum, 0);
 if (budget < minimums) {
   console.error(`The budget ${budget} is below the total of the minimum payments ${minimums}.`);
@@ -51,6 +67,10 @@ while (debts.some((d) => d.balance > 0.005) && month < 600) {
 }
 
 console.log(`Order: ${order}, budget ${budget} a month`);
-for (const d of debts) console.log(`${d.name}: paid off in month ${d.doneMonth ?? 'not within 50 years'}, interest ${d.interest.toFixed(2)}`);
+for (const d of debts) console.log(`${d.name}: ${d.doneMonth === null ? 'not paid off within 50 years' : `paid off in month ${d.doneMonth}`}, interest ${d.interest.toFixed(2)}`);
 const total = debts.reduce((sum, d) => sum + d.interest, 0);
-console.log(`Debt free in month ${month}. Total interest ${total.toFixed(2)}.`);
+if (debts.some((d) => d.balance > 0.005)) {
+  console.log(`Not debt free within 50 years. Interest so far ${total.toFixed(2)}. Check any debt whose minimum is below its monthly interest.`);
+} else {
+  console.log(`Debt free in month ${month}. Total interest ${total.toFixed(2)}.`);
+}

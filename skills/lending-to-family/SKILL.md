@@ -1,10 +1,10 @@
 ---
 name: lending-to-family
-description: Helps someone decide whether to lend money to, give money to, or say no to a relative or friend, sets an amount they can afford to lose, writes a simple repayment note, and drafts kind words for saying no or asking for repayment. Use when someone asks "should I lend money to my brother", "how do I say no to family asking for money", "a friend owes me money", "how to ask for money back politely", "loan or gift to family" or "I send money home every month and can't save".
+description: Helps someone decide whether to lend money, give it, or say no to a relative or friend, sets an amount they can afford to lose, writes a simple family loan agreement, and drafts kind words for saying no or asking to be repaid. Use when someone asks "should I lend money to my brother", "how do I say no to family asking for money", "a friend owes me money", "how to ask for money back politely", "loan or gift to family", "should I co-sign a loan" or "I send money home every month and can't save".
 license: MIT
 ---
 
-# Lending to Family
+# Lending Money to Family or Friends: Loan, Gift or Saying No
 
 Money between relatives and friends mixes two things that rarely sit well together: love and repayment terms. In many families, supporting others is a duty and a source of pride, not a problem to fix. This skill respects that. It helps the person decide what they can give without harming their own household, choose between a loan and a gift, and find the words for the hard conversations.
 
@@ -26,6 +26,7 @@ Check against the person's own plan:
 
 - Would lending this empty their emergency fund or stop a debt payment? If so, the honest answer may be a smaller amount.
 - Would they need to borrow themselves to lend it? Advise strongly against borrowing on a card or loan to lend to someone else, and against co-signing or guaranteeing a loan without understanding that they become liable for the whole debt.
+- If the request comes from a gambling, drug or alcohol problem, money often keeps the problem going. Paying a specific bill directly, or helping them reach a support service, may help more than cash.
 - Can they give a smaller amount as a gift instead of a larger loan? A gift has no repayment to chase and often protects the relationship better.
 
 ## Loan, gift or other help

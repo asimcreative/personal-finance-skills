@@ -1,10 +1,10 @@
 ---
 name: savings-goal-planner
-description: Turns a wish such as a holiday, wedding, deposit, laptop or school fees into a savings goal with a price, a date and a monthly amount, ranks several goals against each other, and sets up sinking funds for known yearly costs. Use when someone asks "how much should I save each month for", "help me save for a house deposit", "saving for a wedding", "sinking funds", "how long will it take to save" or juggles several goals at once.
+description: Turns a wish such as a holiday, wedding, house deposit, car, laptop or school fees into a savings goal with a cost, a date and a monthly amount, ranks competing goals, and sets up sinking funds for known yearly costs. Use when someone asks "how much should I save each month", "how long will it take to save", "help me save for a house deposit", "saving for a wedding", "what are sinking funds" or juggles several savings goals at once.
 license: MIT
 ---
 
-# Savings Goal Planner
+# Savings Goal Planner: Monthly Amount, Timeline and Sinking Funds
 
 A goal becomes reachable when it has three numbers: how much, by when, and how much each month. This skill gets those numbers, checks them against the budget, and decides what happens when several goals compete for the same money. The agent plans; the person moves the money.
 

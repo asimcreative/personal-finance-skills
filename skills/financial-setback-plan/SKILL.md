@@ -1,10 +1,10 @@
 ---
 name: financial-setback-plan
-description: Makes a calm, ordered plan after a sudden loss of income or a large unexpected cost, such as job loss, illness, a business closing or a family emergency, covering a 30-day survival budget, which bills to protect first, how to talk to lenders and landlords early, support to check, and scams to avoid. Use when someone says "I lost my job", "I can't pay my bills this month", "my income dropped", "behind on rent", "which bills should I pay first" or "I am in financial trouble".
+description: Builds a calm, ordered plan after a sudden income loss or a large unexpected cost, such as job loss, illness, a business closing or a family emergency, with a 30-day survival budget, which bills to pay first, hardship scripts for lenders and landlords, support to check, and scams to avoid. Use when someone says "I lost my job", "I can't pay my bills this month", "my income dropped", "behind on rent", "which bills should I pay first" or "I am in financial trouble".
 license: MIT
 ---
 
-# Financial Setback Plan
+# Lost Your Job or Cannot Pay Bills: Financial Hardship Plan
 
 When income stops or a large bill lands, panic leads to bad choices: paying whoever shouts loudest, borrowing at any price, or ignoring letters. This skill builds a short, ordered plan for the next 30 to 90 days. The tone is calm and practical. The agent never contacts creditors, applies for anything or moves money without the person's clear approval.
 
@@ -78,6 +78,8 @@ Ask where the person lives, then suggest checking official sources for:
 Do not tell the person they qualify for anything. Eligibility rules change and depend on details; direct them to the official source.
 
 ## Scams and costly traps
+
+- Borrowing against the home or car to pay off cards. It can turn a debt that hurts the credit record into one that puts the home or car at risk. Ask a free debt adviser before signing anything secured.
 
 - Debt "relief" firms that charge upfront fees or tell people to stop paying all bills.
 - Payday and instant loans with very high costs, and loan offers that ask for a fee before paying out.

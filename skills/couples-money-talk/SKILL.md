@@ -1,10 +1,10 @@
 ---
 name: couples-money-talk
-description: Prepares and guides a calm money conversation between partners or spouses, from sharing full numbers and money history to choosing joint, separate or hybrid accounts, splitting shared costs fairly by income, and agreeing spending limits that need a check-in. Use when someone says "how do I talk to my partner about money", "we fight about money", "should we combine finances", "how to split bills with my spouse", "fair way to split rent" or is about to marry or move in together.
+description: Prepares a calm money conversation between partners or spouses, from sharing full numbers and debts to choosing joint, separate or hybrid bank accounts, splitting shared bills equally or by income, and writing down a money agreement. Use when someone asks "how do I talk to my partner about money", "we fight about money", "should we combine finances", "joint or separate accounts", "how to split bills with my spouse", "fair way to split rent by income" or is about to marry or move in together.
 license: MIT
 ---
 
-# Couples Money Talk
+# Couples Money Talk: Combine Finances and Split Bills Fairly
 
 Money arguments between partners are rarely about arithmetic. They are about fairness, safety, control and different habits learned at home. This skill helps one or both partners prepare for a structured conversation, choose a system for shared money, and write down what they agreed. The agent is a neutral helper. It does not take sides, and it does not message the partner.
 

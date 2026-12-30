@@ -1,10 +1,10 @@
 ---
 name: big-purchase-check
-description: Checks whether a large household purchase such as a car, motorbike, appliance, phone, furniture or electronics fits the budget, by working out the full cost of owning it, comparing paying cash, saving up, an instalment plan or a loan, and spelling out the total paid and the monthly squeeze. Use when someone asks "can I afford this car", "should I buy on instalments", "is 0% financing a good deal", "pay cash or finance", "how much car can I afford" or "is this loan offer fair".
+description: Works out whether a big purchase such as a car, motorbike, appliance, phone or furniture fits the budget, by adding the full cost of owning it and comparing cash, saving up, store instalments, buy now pay later and a loan on the total paid, not just the monthly payment. Use when someone asks "can I afford this car", "how much car can I afford", "pay cash or finance", "is 0% financing a good deal", "should I buy on instalments", "car loan calculator" or "is this loan offer fair".
 license: MIT
 ---
 
-# Big Purchase Check
+# Can I Afford It? Big Purchase and Car Loan Check
 
 The price tag is only the start of what a big purchase costs. This skill finds the full cost, tests it against the budget and the emergency fund, and compares ways to pay, so the person decides with the real numbers in front of them. The agent does not apply for credit, accept offers or buy anything.
 
@@ -46,6 +46,7 @@ The standard monthly payment for a fixed-rate loan:
 r = annual rate / 12
 payment = loan x r / (1 - (1 + r)^-months)
 total paid = payment x months
+At 0% interest the formula divides by zero; the payment is simply loan / months.
 ```
 
 Hypothetical example: 12,000 borrowed at 8% a year.
@@ -57,6 +58,8 @@ Term        Monthly payment   Total paid   Interest
 ```
 
 The longer term lowers the payment by about 83 a month but costs about 1,087 more in total, and the person owes money for two more years on something losing value. Show both lines every time; sellers often show only the monthly figure.
+
+If the lender's quoted payment is higher than the formula gives at their stated rate, ask what is included: arrangement fees, insurance or add-ons rolled into the loan. Ask for the total amount payable in writing and compare that, not the headline rate.
 
 **Paying cash** costs nothing in interest, but check that it does not empty the emergency fund. Paying cash and then putting the next surprise on a card is worse than a cheap loan.
 

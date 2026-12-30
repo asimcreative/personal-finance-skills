@@ -1,10 +1,10 @@
 ---
 name: cash-flow-calendar
-description: Maps every pay date and bill due date across the month, finds the days when the account would dip below zero even though the monthly budget balances, and fixes the timing with a payday split, a one-month buffer or requests to move due dates. Use when someone says "I run out of money before payday", "bills come out before I get paid", "I keep getting overdraft fees", "paid weekly but rent is monthly", "which paycheck pays which bill" or "late fees even though I can afford my bills".
+description: Maps every payday and bill due date day by day, finds the days the account would go below zero even when the monthly budget balances, and fixes the timing with a one-month buffer, bill-to-paycheck matching or moved due dates. Use when someone says "I run out of money before payday", "bills come out before I get paid", "I keep getting overdraft fees", "paid biweekly but rent is monthly", "which paycheck pays which bill" or "late fees even though I can afford my bills".
 license: MIT
 ---
 
-# Cash Flow Calendar
+# Cash Flow Calendar: Match Bills to Paydays and Stop Overdraft Fees
 
 A budget can balance over the month and still fail on the 3rd, because rent leaves before the salary arrives. Timing problems cause overdraft fees, late fees and bounced payments that look like overspending but are not. This skill lays the month out day by day, finds the low points and fixes them.
 
@@ -47,7 +47,7 @@ The month spends 2,100 against income of 2,800, so on paper it has 700 spare. Bu
 
 ## Weekly and two-weekly pay
 
-- Pay every two weeks usually means 26 payments a year, so two months of the year have three paydays. Pay weekly means some months have five. Do not budget the extra paycheck into normal months. Plan it in advance for the buffer, a sinking fund or a goal.
+- Pay every two weeks means 26 payments in most years (27 in some, depending on where the first payday falls), so two or three months of the year have three paydays. Pay weekly means 52 or 53 payments, and four or five months have five paydays. Count them from the real pay dates for the coming year. Do not budget the extra paycheck into normal months. Plan it in advance for the buffer, a sinking fund or a goal.
 - For weekly pay, convert monthly bills to a weekly set-aside: monthly amount x 12 / 52.
 
 ## Check the calendar

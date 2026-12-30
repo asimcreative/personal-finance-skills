@@ -1,10 +1,10 @@
 ---
 name: irregular-income-budget
-description: Plans household money when income changes month to month, as for freelancers, gig workers, commission sales, farmers and seasonal or self-employed workers, using a baseline month, a holding account that pays a steady "salary", a tax set-aside and a priority list for good and bad months. Use when someone says "my income is different every month", "budget for freelancers", "how do I budget with commission pay", "feast or famine" or "I never know what I will earn".
+description: Sets up a budget for income that changes every month, for freelancers, gig workers, commission sales, farmers and seasonal or self-employed workers, using a low-month baseline, a holding account that pays a steady salary, a tax set-aside and written rules for good and bad months. Use when someone says "my income is different every month", "budget for freelancers", "how do I budget with commission pay", "variable income budget", "feast or famine" or "I never know what I will earn".
 license: MIT
 ---
 
-# Irregular Income Budget
+# Irregular Income Budget for Freelancers and Gig Workers
 
 When pay arrives in uneven amounts, a normal monthly budget fails in the first slow month. The fix is to stop budgeting from what came in this month. Instead, the household lives on a steady amount it pays itself from a buffer, and good months refill the buffer. This skill sets that system up step by step.
 
@@ -19,7 +19,7 @@ When pay arrives in uneven amounts, a normal monthly budget fails in the first s
 
 ## Step 1: separate tax and business money
 
-Before anything else, each payment received is split three ways: tax set-aside, business costs, and pay for the household. Tax rules, rates and payment dates depend on the country and the person's situation. Do not quote a percentage. Ask the person to get their set-aside rate from their accountant, tax office guidance or last year's return, and keep the tax money in its own account.
+Before anything else, each payment received is split three ways: tax set-aside, business costs, and pay for the household. Some countries also expect self-employed people to pay social contributions or advance tax instalments during the year, not only at year end; ask the person to check the official tax office guidance so the payment dates go on the calendar. Tax rules, rates and payment dates depend on the country and the person's situation. Do not quote a percentage. Ask the person to get their set-aside rate from their accountant, tax office guidance or last year's return, and keep the tax money in its own account.
 
 ## Step 2: find the baseline
 

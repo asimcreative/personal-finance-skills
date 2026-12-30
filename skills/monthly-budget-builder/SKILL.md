@@ -1,10 +1,10 @@
 ---
 name: monthly-budget-builder
-description: Builds a monthly household budget from real take-home pay and real spending, with fixed bills, day-to-day spending, sinking funds for irregular costs, savings and debt payments, so every unit of income has a job and the plan balances to zero. Use when someone says "help me make a budget", "where does my money go each month", "I want a simple budget", "zero-based budget", "50/30/20" or "I keep running out of money before payday".
+description: Builds a monthly household budget from real take-home pay and real statements, with fixed bills, day-to-day spending, sinking funds for irregular costs, savings and debt payments, balanced to zero, and explains the zero-based, 50/30/20, pay-yourself-first and envelope methods. Use when someone says "help me make a budget", "how to make a monthly budget", "where does my money go each month", "simple budget for beginners", "zero-based budget", "50/30/20 rule" or "I keep running out of money before payday".
 license: MIT
 ---
 
-# Monthly Budget Builder
+# Monthly Budget Builder: Make a Zero-Based Household Budget
 
 A budget is a plan for next month's money, written before the month starts. This skill builds one from what the household really earns and really spends, not from what it wishes it spent. The agent drafts the plan and explains the trade-offs. The person decides every number, because only they know which costs they will accept cutting.
 

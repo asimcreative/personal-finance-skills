@@ -1,10 +1,10 @@
 ---
 name: debt-payoff-planner
-description: Lists every debt with balance, rate and minimum payment, compares the avalanche (highest rate first) and snowball (smallest balance first) orders, and builds a month-by-month payoff schedule with a debt-free date and total interest, using a small script. Use when someone asks "how do I pay off my debt", "snowball or avalanche", "which credit card should I pay first", "when will I be debt free" or "I only ever pay the minimum".
+description: Lists every debt with balance, APR and minimum payment, compares the debt avalanche (highest rate first) and debt snowball (smallest balance first), and builds a month-by-month payoff schedule with a debt-free date and total interest using a small script. Use when someone asks "how do I pay off my debt", "debt snowball vs avalanche", "which credit card should I pay off first", "when will I be debt free", "debt payoff calculator" or "I only ever pay the minimum".
 license: MIT
 ---
 
-# Debt Payoff Planner
+# Debt Payoff Planner: Snowball vs Avalanche Calculator
 
 Paying off several debts is a sequencing problem: pay every minimum, then send all the extra money to one target debt at a time, and roll each finished payment into the next. This skill picks the order with the person, shows the cost of each choice, and writes a schedule they can follow. It does not make payments or contact lenders.
 
@@ -29,7 +29,7 @@ Also ask about:
 
 ## Choosing the order
 
-**Avalanche:** extra money goes to the highest interest rate first. It costs the least interest.
+**Avalanche:** extra money goes to the highest interest rate first. With fixed minimums and no fees it costs the least interest, though the gap is often small when the rates are close together.
 
 **Snowball:** extra money goes to the smallest balance first. It costs more interest but gives an early win, which helps many people keep going.
 
@@ -48,9 +48,11 @@ node payoff.mjs debts.json 400 snowball
 
 The script charges interest as balance times APR divided by 12 each month, pays every minimum, then sends the rest to the target. Real lenders may charge daily interest, add fees, or apply payments in their own order, so the result is a plan, not a statement.
 
-The script keeps each minimum fixed at today's amount. Card minimums are often a percentage of the balance, so the lender's required minimum shrinks as the balance falls. Tell the person to keep paying the planned amount anyway: following the shrinking minimum is how card debt lasts for many years. If a debt's minimum is less than its monthly interest, the balance grows; the script reports it as not paid off, and that debt needs attention first.
+The script uses one rate per debt. For a 0% or promotional period, run it with the rate that applies after the promotion, then compare the payoff month with the promotion end date: any balance left at that date starts costing the full rate. If the promotion has a deferred-interest clause, clearing it before the end date usually comes first.
 
-Before running it, check the total budget is at least the sum of all minimums. The script refuses a budget below that, because the plan would already be missing payments.
+The script keeps each minimum fixed at today's amount. Card minimums are often a percentage of the balance, so the lender's required minimum shrinks as the balance falls. Tell the person to keep paying the planned amount anyway: following the shrinking minimum is how card debt lasts for many years. If a debt's minimum is less than its monthly interest, the balance grows; the script reports it as not paid off within 50 years, and that debt needs attention first. Quick check by hand: balance x APR / 12. A card of 2,400 at 24% costs about 48 a month in interest, so a minimum of 60 repays only about 12 of the balance in the first month.
+
+Before running it, check the total budget is at least the sum of all minimums. The script refuses a budget below that, because the plan would already be missing payments, and it refuses an order other than avalanche or snowball. Check the debt file before you trust the output: APR as a percentage (24, not 0.24), balances from this month's statement, and no debt listed twice.
 
 For the hypothetical debts above with 400 a month:
 

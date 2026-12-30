@@ -1,10 +1,10 @@
 ---
 name: emergency-fund-planner
-description: Sizes an emergency fund from a household's essential monthly costs and income risk, picks a starter target and a full target, sets a monthly build schedule, and lays out where to keep the money and what counts as an emergency. Use when someone asks "how much emergency fund do I need", "3 or 6 months of expenses", "where should I keep my emergency savings", "should I save or pay off debt first" or "I have no savings at all".
+description: Sizes an emergency fund from essential monthly costs and how secure the household income is, sets a starter target and a full target, builds a monthly saving schedule, and covers where to keep the money and what counts as an emergency. Use when someone asks "how much should I have in an emergency fund", "3 or 6 months of expenses", "where should I keep my emergency savings", "should I save or pay off debt first" or "I have no savings at all".
 license: MIT
 ---
 
-# Emergency Fund Planner
+# Emergency Fund Planner: How Much to Save and Where to Keep It
 
 An emergency fund is cash set aside for a sudden loss of income or an unplanned essential cost. Its job is to stop one bad month from turning into new debt. It is not an investment, and it is judged by one thing: can the household reach it quickly when something goes wrong. This skill sizes the fund, sets a pace to build it, and writes the rules for using it.
 
@@ -20,7 +20,7 @@ An emergency fund is cash set aside for a sudden loss of income or an unplanned 
 
 Work in two stages. A large target with nothing saved yet feels impossible; a small first step does not.
 
-**Starter fund.** A fixed amount that covers a typical surprise: a car repair, a medical bill, a broken phone the person needs for work. Ask what their last two surprises cost and use that as a guide. Many people pick something near half a month to one month of essentials.
+**Starter fund.** A fixed amount that covers a typical surprise: a car repair, a medical bill, a broken phone the person needs for work. Ask what their last two surprises cost and use that as a guide. There is no standard figure. A practical starting point is enough to cover the larger of those two recent surprises, then move on to the full fund.
 
 **Full fund.** A number of months of essential costs. A common rule of thumb is three to six months. Use the questions above to choose where in that range, and say why.
 
