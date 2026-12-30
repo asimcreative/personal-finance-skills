@@ -1,10 +1,10 @@
 ---
 name: recurring-bills-audit
-description: Finds every recurring charge in a household's statements, including subscriptions, memberships, insurance, phone, internet and annual renewals, then marks each one keep, downgrade, renegotiate or cancel, and drafts call scripts and cancellation messages for the person to send. Use when someone says "find my subscriptions", "cancel unused subscriptions", "lower my phone bill", "my bills keep going up", "audit my direct debits" or "negotiate my internet bill".
+description: Finds every recurring charge in a year of statements, including subscriptions, memberships, insurance, phone, internet and annual renewals, marks each one keep, downgrade, renegotiate or cancel, and drafts call scripts and cancellation messages for the person to send. Use when someone says "find my subscriptions", "cancel unused subscriptions", "how to lower my phone bill", "my bills keep going up", "audit my direct debits", "negotiate my internet bill" or "save money on monthly bills".
 license: MIT
 ---
 
-# Recurring Bills Audit
+# Subscription Audit: Cancel Unused Subscriptions and Lower Monthly Bills
 
 Recurring charges are easy to start and easy to forget, and prices often rise at renewal without anyone noticing. A yearly audit usually finds money with no change to daily life. This skill lists every repeating charge, sorts each one, and prepares the words the person needs to cancel or renegotiate. The agent never cancels, signs up or calls on the person's behalf without their clear go-ahead for each one.
 
@@ -48,6 +48,7 @@ The person decides each mark. Something unused for a month may still be valued.
 - Check the contract end date and any early exit fee. Sometimes waiting two months is cheaper.
 - Check what is lost: stored files, photos, purchase history, loyalty points, a locked-in old price that will not come back.
 - For insurance, never cancel the old policy before the new one is in place. A gap in cover can be costly and in some places breaks the law for compulsory cover, such as vehicle insurance. Ask the person to confirm the start date of the new policy first.
+- Stopping a direct debit or card payment at the bank is not the same as cancelling. The contract usually still runs, the provider can chase the unpaid amount with fees, and some send it to collectors. Cancel with the provider first, then stop the payment once they confirm.
 - Download anything worth keeping.
 - Note the cancellation date and keep the confirmation. Check the next statement to make sure the charge stopped.
 

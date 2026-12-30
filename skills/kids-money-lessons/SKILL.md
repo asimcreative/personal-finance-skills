@@ -1,10 +1,10 @@
 ---
 name: kids-money-lessons
-description: Plans age-appropriate money lessons for children and teenagers at home, including pocket money or allowance rules, spend-save-give jars, waiting before buying, first bank accounts, earning, and honest family talks about what things cost. Use when a parent asks "how do I teach my kids about money", "how much pocket money should I give", "should allowance be tied to chores", "my teenager wastes money", "first bank account for my child" or wants money activities for kids.
+description: Plans age-by-age money lessons for children and teenagers at home, with pocket money or allowance rules, spend-save-give jars, saving for a goal, a first bank account, earning, scam awareness and honest family talks about cost. Use when a parent asks "how do I teach my kids about money", "how much pocket money should I give", "should allowance be tied to chores", "my teenager wastes money", "first bank account for my child" or wants money activities for kids.
 license: MIT
 ---
 
-# Kids Money Lessons
+# Teaching Kids About Money: Pocket Money and Allowance by Age
 
 Children learn money mostly by handling it and by watching how adults handle it. This skill helps a parent or carer choose a few habits to practise at the child's age, set clear pocket money rules, and plan short, real conversations. It does not set a "right" amount of money for a child; that depends on the family's income, culture and what the money is meant to cover.
 

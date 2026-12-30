@@ -1,10 +1,10 @@
 ---
 name: net-worth-statement
-description: Builds a household net worth statement that lists what is owned and what is owed, values each item honestly, separates cash you can reach from assets you cannot easily sell, and sets up a simple quarterly tracker to see progress over time. Use when someone asks "how do I calculate my net worth", "what am I worth financially", "assets and liabilities list", "track my net worth", "am I making progress with money" or wants one page that shows their whole financial picture.
+description: Calculates household net worth by listing assets and debts on one date, valuing the home, car and investments cautiously, separating cash you can reach from money locked in a home or retirement account, and setting up a quarterly net worth tracker. Use when someone asks "how do I calculate my net worth", "what is my net worth", "assets and liabilities list", "net worth tracker", "am I making progress with money" or wants one page that shows their whole financial picture.
 license: MIT
 ---
 
-# Net Worth Statement
+# Net Worth Calculator and Tracker: Assets Minus Debts
 
 Net worth is everything owned minus everything owed, on one date. One reading means little. The same reading every three months shows whether the household is moving forward, even in years when the monthly budget feels like a struggle. This skill builds the first statement and a tracker to repeat it.
 
@@ -35,6 +35,7 @@ Ask for a single date, such as the last day of the month, and read every figure 
 - **Retirement accounts:** include them, but show them on their own line. They often cannot be reached until a set age without penalties, and rules differ by country.
 - **Business owned by the person:** hard to value. Either leave it out or list it on a separate line marked as an estimate, so it does not hide what is happening with everything else.
 - **Money lent out:** include only if repayment is likely. Otherwise leave it at zero and note it.
+- **Joint assets and debts:** for a couple tracking one household, count each item once. For a personal statement, count your share and note the rest; a joint loan may still make each borrower liable for the whole amount, depending on the agreement.
 
 ## Lay it out
 

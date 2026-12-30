@@ -1,10 +1,10 @@
 ---
 name: windfall-plan
-description: Plans what to do with a lump sum such as a bonus, tax refund, inheritance, gift, insurance payout, sale proceeds or back pay, starting with a pause, then taxes owed, then emergency fund, costly debt, goals and a share to enjoy, with a written split before any money moves. Use when someone asks "what should I do with my bonus", "I got an inheritance", "how to use my tax refund", "I received a lump sum", "pay off debt or save my bonus" or "I sold my car, what now".
+description: Plans what to do with a lump sum such as a bonus, tax refund, inheritance, gift, insurance payout, sale proceeds or back pay, starting with a pause, then tax owed, then the emergency fund, costly debt, goals and a share to enjoy, written down before any money moves. Use when someone asks "what should I do with my bonus", "what to do with an inheritance", "how to use my tax refund", "I received a lump sum", "pay off debt or save my bonus" or "I sold my car, what now".
 license: MIT
 ---
 
-# Windfall Plan
+# What to Do With a Windfall: Bonus, Inheritance or Lump Sum Plan
 
 A lump sum can fix a lot or vanish in a few weeks with nothing to show. The difference is usually a written plan made before spending starts. This skill helps the person pause, deal with obligations, then split the money across priorities they choose, with a part set aside to enjoy.
 
@@ -56,6 +56,7 @@ The share to enjoy matters. People who allow none often abandon the plan or feel
 When the amount is large compared with the person's yearly income, such as an inheritance or a property sale:
 
 - Keep the pause longer and do nothing permanent in the meantime.
+- Check the deposit protection limit per person per bank. A large sum may need to be split across separate banks or institutions to stay inside it while the person decides.
 - Suggest getting advice from a licensed, fee-transparent financial adviser and a tax adviser. Explain that they should ask how the adviser is paid and whether the adviser earns commission on products sold.
 - Be cautious of anyone, including friends and family, who brings an "opportunity" soon after hearing about the money.
 - Avoid putting money into anything the person does not understand. The agent explains general concepts only and does not recommend products or investments.

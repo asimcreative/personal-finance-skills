@@ -1,10 +1,10 @@
 ---
 name: spending-review
-description: Reviews two or three months of bank and card statements, sorts every transaction into clear categories, separates one-off costs from habits, and finds the few changes that would free up the most money without shame or blame. Use when someone says "where is all my money going", "analyse my bank statement", "categorise my spending", "I spend too much on food delivery", "find leaks in my spending" or shares a statement export and asks what to cut.
+description: Reviews two or three months of bank and card statements, sorts every transaction into a few clear categories, separates one-off costs from habits, finds fees and creep, and picks the few changes that free the most money, without shame. Use when someone says "where is all my money going", "analyse my bank statement", "categorise my spending", "track my expenses", "I spend too much on food delivery", "find leaks in my spending" or shares a statement export and asks what to cut.
 license: MIT
 ---
 
-# Spending Review
+# Spending Review: Categorise Bank Statements and Find Where Money Goes
 
 Most people guess their spending wrong, usually by a wide margin on small, frequent purchases. A spending review replaces the guess with a count. The goal is not a lecture. It is a short list of facts the person did not know and two or three changes they choose to try.
 
@@ -40,6 +40,7 @@ Rules while sorting:
 - Transfers between the person's own accounts are not spending. Count them once, or the totals double.
 - Card payments from the bank account are not spending either if the card's purchases are already counted. Count the purchases, not the payment.
 - Refunds reduce the category they came from.
+- Card interest and fees appear on the card statement, not the bank one. Add them to Fees, or the cost of carrying a balance disappears from the review.
 - When a description is unclear, list it for the person to label. Do not guess a merchant's category from a cryptic code.
 - Large one-off costs (a laptop, a wedding gift, a car repair) go in a separate list so they do not distort the monthly average.
 
