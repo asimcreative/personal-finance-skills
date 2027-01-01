@@ -6,6 +6,8 @@
 
 **[Browse and search the skills on the website](https://asimcreative.github.io/personal-finance-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 > **Note:** These skills are for education and planning. They are not financial, tax or legal advice. Rules, rates and benefits differ by country and change over time, so confirm important decisions with a licensed professional or an official source where you live.
 
 ## Install
